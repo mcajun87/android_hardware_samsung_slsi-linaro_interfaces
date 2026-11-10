@@ -32,7 +32,6 @@ cc_binary {
         "libbinder",
         "liblog",
         "libui",
-        "libion",
         "libexynosgraphicbuffer",
         "vendor.samsung_slsi.hardware.SbwcDecompService@1.0",
         "libsbwcwrapper",
