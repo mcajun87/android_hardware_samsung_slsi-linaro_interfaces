@@ -31,7 +31,6 @@ cc_binary {
         "liblog",
         "libbase",
         "libui",
-        "libion",
         "libexynosgraphicbuffer",
         "android.hardware.common-V2-ndk",
         "vendor.samsung_slsi.hardware.SbwcDecompService-V1-ndk",
